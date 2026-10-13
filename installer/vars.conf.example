@@ -1,0 +1,15 @@
+# Local signing configuration for AddressPrinter's installer build.
+#
+# Copy this file to vars.conf (same folder) and fill in the real values.
+# vars.conf is git-ignored and MUST NEVER be committed: it points at the
+# Certum SimplySign folder, which holds the TOTP seed (otpauthuri.txt).
+#
+# Used by build_installer.ps1 when signing is enabled (the default).
+# Pass -SkipSign for an unsigned local test build that needs no vars.conf.
+
+# Absolute path to the Certum codesigning folder (contains ssign.exe and
+# otpauthuri.txt). No trailing backslash.
+SignRoot=C:\path\to\certum-codesigning
+
+# Certum account e-mail that owns the certificate.
+CertumEmail=you@example.com

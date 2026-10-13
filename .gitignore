@@ -16,5 +16,9 @@ obj/
 installer/payload/
 installer/output/
 
+# Local signing config (holds the path to the Certum seed folder).
+# vars.conf.example is the committed template.
+installer/vars.conf
+
 ## Misc
 *.log

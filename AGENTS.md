@@ -31,6 +31,11 @@ dotnet build -c Release   # Release build
 
 - Output: `bin\Debug\net10.0-windows\AddressPrinter.exe`
 - Toolchain pin: **.NET 10 SDK** (required for building only; runtime ships with Windows/.NET)
+- **Installer:** `installer\build_installer.ps1` publishes a self-contained single-file exe
+  (win-x64), signs it, and compiles `installer\AddressPrinter.iss` with Inno Setup 6.
+  Signing is the default (Certum SimplySign via `ssign.exe`); pass `-SkipSign` for an
+  unsigned local build. Signing paths/credentials come from a git-ignored
+  `installer\vars.conf` (committed template: `installer\vars.conf.example`).
 
 ## 🔒 IRON RULES
 
@@ -44,6 +49,10 @@ dotnet build -c Release   # Release build
    `Resources/gen_icon.py` (build target `GenerateIcon`, requires Pillow + skia-python).
    `app.ico` is committed and serves as fallback — only ever edit the SVG, never
    circumvent the build step or generate `app.ico` by hand.
+4. **Never commit signing secrets or personal paths.** `installer/vars.conf` is
+   git-ignored and points at the Certum seed folder; only `vars.conf.example`
+   (placeholders) belongs in the repo. No cert paths, account e-mails or TOTP
+   seeds in any committed file.
 
 ## Conventions
 

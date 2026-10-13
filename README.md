@@ -1,8 +1,25 @@
 # AddressPrinter
 
+<img src="Resources/preview_256.png" alt="AddressPrinter icon" width="64" align="left" hspace="12">
+
 Automatically prints address, sender, and #PORTO labels on a thermal label printer.
 
 **AddressPrinter was built for Phomemo label printers and was exclusively tested with the Phomemo M220 (USB, 203 DPI).** Other printers or models are not guaranteed to be supported.
+
+<br clear="left">
+
+## Download
+
+Grab the latest build from the [Releases](https://github.com/slohmaier/AddressPrinter/releases) page:
+
+- **Installer** (`AddressPrinter-Setup-<version>.exe`) – Start Menu entry, optional
+  desktop icon and a clean uninstall via Programs & Features.
+- **Portable** (`AddressPrinter.exe`) – a single self-contained file, no .NET runtime
+  to install. Just run it; settings live in `%APPDATA%\AddressPrinter`.
+
+Both files are Authenticode-signed with a personal development certificate, so Windows
+SmartScreen may still warn on machines that do not trust it – choose
+"More info → Run anyway".
 
 ## Features
 
@@ -13,6 +30,22 @@ Automatically prints address, sender, and #PORTO labels on a thermal label print
 - **Label size** – width and height of the loaded label (in mm) configured in settings; the layout adapts automatically.
 - **Theme** – light, dark, or follow system.
 - **Localisation** – 8 languages: English, German, Spanish, French, Italian, Japanese, Dutch, Portuguese.
+
+## Usage
+
+| Action | Effect |
+| --- | --- |
+| Print #PORTO | Prompts for the DHL code, then prints the `#PORTO` label |
+| Print sender | Prints the sender address configured in the settings |
+| Print address | Prompts for a recipient, then prints the address label |
+| Print from address book | Opens the address book to print or delete a saved recipient |
+| Settings… | Printer, theme, language, sender and label size |
+
+### Accessibility
+
+The interface is fully keyboard-operable and screen-reader friendly: every control is
+reachable with Tab, carries an accessible name, and the light/dark themes keep sufficient
+contrast. Print result and errors are surfaced as standard dialogs.
 
 ## Requirements
 

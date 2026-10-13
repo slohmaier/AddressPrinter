@@ -66,6 +66,18 @@ UninstallDisplayIcon={app}\{#MyAppExeName}
 UninstallDisplayName={#MyAppName} {#MyAppVersion}
 WizardStyle=modern
 
+; Code signing for Setup.exe + the uninstaller. Activated by ISCC's /DSignSetup,
+; which build_installer.ps1 passes together with the matching /Ssigntool=<command>
+; definition.
+;
+; Without this directive ISCC signs NOTHING no matter what sign tools are declared
+; on the command line: /Ssigntool= only DEFINES a tool named "signtool", and a
+; definition with no SignTool= reference is inert.
+#ifdef SignSetup
+SignTool=signtool
+SignedUninstaller=yes
+#endif
+
 LicenseFile=..\LICENSE
 
 [Languages]
@@ -82,6 +94,7 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 Source: "payload\*";                 DestDir: "{app}"; Flags: ignoreversion recursesubdirs
 Source: "..\LICENSE";              DestDir: "{app}"; DestName: "LICENSE.txt";   Flags: ignoreversion
 Source: "..\README.md";            DestDir: "{app}"; DestName: "README.txt";    Flags: ignoreversion
+Source: "..\CHANGELOG.md";         DestDir: "{app}"; DestName: "CHANGELOG.txt";  Flags: ignoreversion
 
 [Icons]
 Name: "{group}\{#MyAppName}";                       Filename: "{app}\{#MyAppExeName}"
