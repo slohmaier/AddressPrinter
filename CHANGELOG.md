@@ -23,6 +23,11 @@ First stable release.
   uninstall; a portable single-file exe is shipped alongside it.
 - Both the exe and the installer are Authenticode-signed (Certum SimplySign).
 
+### Fixed
+- The Settings window no longer clips the "Label size" group and the Save/Cancel buttons;
+  its content now scrolls when it exceeds the window height.
+- The address dialog no longer truncates the "Street and house number" label.
+
 ### Known limitations
 - Tested exclusively with the **Phomemo M220** (USB, 203 DPI). Other Phomemo models and
   other thermal label printers are not guaranteed to work.

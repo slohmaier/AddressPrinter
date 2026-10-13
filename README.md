@@ -8,6 +8,8 @@ Automatically prints address, sender, and #PORTO labels on a thermal label print
 
 <br clear="left">
 
+![The AddressPrinter main window: a printer selector and the buttons Print #PORTO, Print sender, Print address, Print from address book and Settings](docs/screenshot-main.png)
+
 ## Download
 
 Grab the latest build from the [Releases](https://github.com/slohmaier/AddressPrinter/releases) page:
@@ -40,6 +42,14 @@ SmartScreen may still warn on machines that do not trust it – choose
 | Print address | Prompts for a recipient, then prints the address label |
 | Print from address book | Opens the address book to print or delete a saved recipient |
 | Settings… | Printer, theme, language, sender and label size |
+
+![The Print #PORTO dialog with a DHL code entered](docs/screenshot-porto.png)
+
+![The Enter address dialog with name, street, postal code/city and country](docs/screenshot-address.png)
+
+![The Address book dialog listing saved recipients with Print, Delete and Close](docs/screenshot-addressbook.png)
+
+![The Settings dialog with printer, appearance, sender and label size](docs/screenshot-settings.png)
 
 ### Accessibility
 
