@@ -133,7 +133,7 @@ if (-not $SkipPublish) {
     Write-Host "Publishing self-contained single-file exe..." -ForegroundColor Cyan
     # DebugType=none keeps the .pdb out of the release: it would otherwise embed
     # absolute source paths and ship inside the installer.
-    dotnet publish $csproj -c Release -p:PublishSingleFile=true -p:DebugType=none -r win-x64 --self-contained true -o $payloadDir --nologo
+    dotnet publish $csproj -c Release -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=none -r win-x64 --self-contained true -o $payloadDir --nologo
     if ($LASTEXITCODE -ne 0) { throw "dotnet publish failed" }
 }
 
