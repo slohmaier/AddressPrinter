@@ -53,6 +53,15 @@ dotnet build -c Release   # Release build
    git-ignored and points at the Certum seed folder; only `vars.conf.example`
    (placeholders) belongs in the repo. No cert paths, account e-mails or TOTP
    seeds in any committed file.
+5. **This repository is public — no internal or personal information.** Never put
+   names or paths of internal repositories, names of other not-yet-public products,
+   personal machine paths, user names, hosts, share names, agent/tooling names or
+   private workflows into files, code comments, commit messages, tag messages,
+   release notes or screenshots. Write in terms of this product instead ("an earlier
+   app in the family", "a local signing helper"). The public author name, this repo's
+   URL and the MIT licence are fine. Check before every commit and every push; if a
+   leak already reached a public branch, a follow-up commit is not enough - the
+   history has to be rewritten, which needs Stefan's explicit approval.
 
 ## Conventions
 

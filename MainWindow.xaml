@@ -12,10 +12,16 @@
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Right">
-            <TextBlock Text="{DynamicResource MainWindow.PrinterLabel}" VerticalAlignment="Center"/>
-            <ComboBox x:Name="PrinterCombo" MinWidth="240" AutomationProperties.Name="{DynamicResource MainWindow.PrinterComboName}"/>
-        </StackPanel>
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0" Text="{DynamicResource MainWindow.PrinterLabel}"
+                       VerticalAlignment="Center" Margin="0,0,8,0"/>
+            <ComboBox Grid.Column="1" x:Name="PrinterCombo" MinWidth="200"
+                      AutomationProperties.Name="{DynamicResource MainWindow.PrinterComboName}"/>
+        </Grid>
 
         <StackPanel Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Stretch" Margin="0,24">
             <Button x:Name="PrintPortoButton" Content="{DynamicResource MainWindow.PrintPorto}" Height="60"

@@ -2,6 +2,19 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+- Controls follow the theme in both modes. Combo boxes, buttons, text fields, group boxes,
+  list rows and scroll bars now draw from the app palette instead of the Aero defaults, so
+  nothing turns light on hover or when a list is scrolled in dark mode.
+- Keyboard focus is marked with an accent ring, and disabled controls are visibly dimmed.
+- Light theme borders are darker, so control boundaries stay visible against the window.
+
+### Fixed
+- The printer label and the printer list no longer overlap on the main window; the list uses
+  the remaining width and the label keeps its space at every window size.
+
 ## [1.0.0] - 2026-10-13
 
 First stable release.
