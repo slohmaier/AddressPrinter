@@ -2,6 +2,15 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.2] - 2026-12-06
+
+### Fixed
+- Labels outside a group box ("Printer:", "Name", "Street and house number", the #PORTO hint)
+  inherited the system's black foreground and were unreadable on the dark theme. Every window now
+  applies the themed window style explicitly, because an implicit style for `Window` does not
+  reach `Window` subclasses.
+- Screenshots regenerated with the corrected text colours.
+
 ## [1.0.1] - 2026-12-06
 
 ### Changed

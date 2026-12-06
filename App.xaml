@@ -21,7 +21,9 @@
             <SolidColorBrush x:Key="AccentBrush" Color="#0E639C"/>
             <SolidColorBrush x:Key="BorderBrush" Color="#3F3F46"/>
 
-            <Style TargetType="{x:Type Window}">
+            <!-- Keyed, not implicit: an implicit style for Window does not apply to Window
+                 subclasses, which left dialog labels inheriting the system's black foreground. -->
+            <Style x:Key="ThemedWindow" TargetType="{x:Type Window}">
                 <Setter Property="Background" Value="{DynamicResource WindowBgBrush}"/>
                 <Setter Property="Foreground" Value="{DynamicResource ControlFgBrush}"/>
             </Style>
