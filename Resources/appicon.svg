@@ -1,23 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AddressPrinter App Icon
+  Basiert auf: slohmaier.com branding app-icon-template.svg
+  Frame (18/476 r92 + innerer Verlauf #2a3f5f -> #1a2330) unveraendert.
+
+  Motiv: Postkarte als Umriss, oben rechts die Briefmarke, unten links der
+  Adressblock aus drei Zeilen. Die Karte traegt die Form (bei 32 px als
+  Rechteck mit Marke lesbar), die Zeilen zeigen den Zweck: Adresse drucken.
+
+  Geometrie:
+    Karte:  x 84..428, y 112..400, rx 30, Strich 24
+    Marke:  x 316..392, y 136..212, rx 12, Strich 20
+    Zeilen: x 112, y 246/302/358, Striche 22, Laengen abnehmend
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+
   <defs>
     <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" style="stop-color:#2a3f5f;stop-opacity:1" />
+      <stop offset="0%"   style="stop-color:#2a3f5f;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#1a2330;stop-opacity:1" />
     </radialGradient>
+    <radialGradient id="markGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   style="stop-color:#ffffff;stop-opacity:1.0" />
+      <stop offset="100%" style="stop-color:#c8dcff;stop-opacity:0.85" />
+    </radialGradient>
   </defs>
+
+  <!-- FRAME (unveraendert aus dem Template) -->
   <rect x="18" y="18" width="476" height="476" rx="92" ry="92" fill="#ffffff" stroke="none"/>
   <rect x="30" y="30" width="452" height="452" rx="80" ry="80" fill="url(#bgGradient)" stroke="none"/>
 
-  <!-- Umschlag (Brief) -->
-  <g transform="translate(60,80)">
-    <rect x="0" y="50" width="330" height="290" rx="24" fill="none" stroke="#ffffff" stroke-width="16"/>
-    <polyline points="0,50 165,180 330,50" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- CONTENT: Postkarte -->
+  <rect x="84" y="112" width="344" height="288" rx="30" ry="30"
+        fill="none" stroke="#e2ebfc" stroke-width="24" opacity="0.95"/>
 
-    <!-- Andere Seite des Briefs: Etikett im Fenster -->
-    <rect x="75" y="120" width="180" height="130" rx="14" fill="none" stroke="#ffffff" stroke-width="12" opacity="0.9"/>
-    <line x1="95" y1="155" x2="235" y2="155" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.8"/>
-    <line x1="95" y1="195" x2="235" y2="195" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.8"/>
-    <line x1="95" y1="235" x2="200" y2="235" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.8"/>
-  </g>
+  <!-- Briefmarke -->
+  <rect x="316" y="136" width="76" height="76" rx="12" ry="12"
+        fill="#e2ebfc" stroke="none" opacity="0.9"/>
+
+  <!-- Adresszeilen -->
+  <line x1="112" y1="246" x2="296" y2="246"
+        stroke="#ffffff" stroke-width="24" stroke-linecap="round" opacity="0.95"/>
+  <line x1="112" y1="302" x2="276" y2="302"
+        stroke="#ffffff" stroke-width="24" stroke-linecap="round" opacity="0.85"/>
+  <line x1="112" y1="358" x2="236" y2="358"
+        stroke="#ffffff" stroke-width="24" stroke-linecap="round" opacity="0.7"/>
+
 </svg>
