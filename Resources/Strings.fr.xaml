@@ -43,6 +43,7 @@
     <sys:String x:Key="Settings.Cancel">Annuler</sys:String>
 
     <sys:String x:Key="Address.Title">Saisir l'adresse</sys:String>
+    <sys:String x:Key="Address.EditTitle">Modifier l'adresse</sys:String>
     <sys:String x:Key="Address.Name">Nom</sys:String>
     <sys:String x:Key="Address.NameBoxName">Nom du destinataire</sys:String>
     <sys:String x:Key="Address.Street">Rue et numéro</sys:String>
@@ -53,6 +54,7 @@
     <sys:String x:Key="Address.CountryBoxName">Pays du destinataire, facultatif</sys:String>
     <sys:String x:Key="Address.SaveAndPrint">Imprimer et enregistrer</sys:String>
     <sys:String x:Key="Address.Print">Imprimer</sys:String>
+    <sys:String x:Key="Address.Save">Enregistrer</sys:String>
     <sys:String x:Key="Address.Cancel">Annuler</sys:String>
     <sys:String x:Key="Address.ValidationMsg">Veuillez remplir au moins le nom, la rue et le code postal/ville.</sys:String>
     <sys:String x:Key="Address.ValidationTitle">Saisie incomplète</sys:String>
@@ -67,11 +69,28 @@
     <sys:String x:Key="AddressBook.Title">Carnet d'adresses</sys:String>
     <sys:String x:Key="AddressBook.ListName">Destinataires enregistrés</sys:String>
     <sys:String x:Key="AddressBook.Print">Imprimer</sys:String>
+    <sys:String x:Key="AddressBook.Edit">Modifier</sys:String>
     <sys:String x:Key="AddressBook.Delete">Supprimer</sys:String>
     <sys:String x:Key="AddressBook.Close">Fermer</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionMsg">Veuillez d'abord sélectionner une adresse dans la liste.</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionTitle">Aucune sélection</sys:String>
     <sys:String x:Key="AddressBook.DeleteConfirm">Supprimer vraiment « {0} » du carnet d'adresses ?</sys:String>
     <sys:String x:Key="AddressBook.DeleteTitle">Supprimer l'adresse</sys:String>
+
+    <!-- WelcomeWindow -->
+    <sys:String x:Key="Welcome.Title">Bienvenue</sys:String>
+    <sys:String x:Key="Welcome.Heading">Bienvenue dans AddressPrinter</sys:String>
+    <sys:String x:Key="Welcome.Intro">Avant d'imprimer votre première étiquette, indiquez l'imprimante et le format d'étiquette utilisés. Vous pourrez modifier ces réglages plus tard dans les paramètres.</sys:String>
+    <sys:String x:Key="Welcome.PrinterLabel">Imprimante</sys:String>
+    <sys:String x:Key="Welcome.PrinterComboName">Sélectionner l'imprimante</sys:String>
+    <sys:String x:Key="Welcome.LabelSize">Format de l'étiquette</sys:String>
+    <sys:String x:Key="Welcome.WidthLabel">Largeur (mm)</sys:String>
+    <sys:String x:Key="Welcome.WidthBoxName">Largeur de l'étiquette en millimètres</sys:String>
+    <sys:String x:Key="Welcome.HeightLabel">Hauteur (mm)</sys:String>
+    <sys:String x:Key="Welcome.HeightBoxName">Hauteur de l'étiquette en millimètres</sys:String>
+    <sys:String x:Key="Welcome.Finish">Terminer</sys:String>
+    <sys:String x:Key="Welcome.Skip">Ignorer</sys:String>
+    <sys:String x:Key="Welcome.ValidationMsg">Veuillez saisir un nombre positif pour la largeur et la hauteur de l'étiquette.</sys:String>
+    <sys:String x:Key="Welcome.ValidationTitle">Format d'étiquette invalide</sys:String>
 
 </ResourceDictionary>

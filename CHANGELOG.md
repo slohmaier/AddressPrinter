@@ -2,6 +2,24 @@
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.0] - 2026-12-15
+
+### Added
+- Address book editing: an "Edit" button, double-click and F2 open the selected address
+  in the address dialog; saving updates the entry in place.
+- First-run welcome screen asking for printer and label width/height, shown once until
+  completed or skipped; existing installations see it once as well.
+- Demo photo of printed labels on an envelope in the README.
+
+### Changed
+- All text entry fields (#PORTO code, addresses, sender, label size and printer) are explicit
+  single-line inputs; pasted line breaks are stripped or collapsed.
+
+### Fixed
+- Custom label sizes from the settings are now validated against the printer driver's
+  print ticket before printing. Without this the driver could fall back to its default
+  paper size, clipping the label and feeding an extra blank label.
+
 ## [1.0.2] - 2026-12-06
 
 ### Fixed

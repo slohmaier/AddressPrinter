@@ -87,6 +87,10 @@ public static class PrintService
             settings.LabelWidthMm / 25.4 * 96,
             settings.LabelHeightMm / 25.4 * 96);
 
+        var printQueue = dialog.PrintQueue;
+        var validated = printQueue.MergeAndValidatePrintTicket(printQueue.UserPrintTicket, dialog.PrintTicket, PrintTicketScope.JobScope);
+        dialog.PrintTicket = validated.ValidatedPrintTicket;
+
         dialog.PrintDocument(doc.DocumentPaginator, $"AddressPrinter – {jobName}");
     }
 

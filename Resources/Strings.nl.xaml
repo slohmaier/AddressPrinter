@@ -43,6 +43,7 @@
     <sys:String x:Key="Settings.Cancel">Annuleren</sys:String>
 
     <sys:String x:Key="Address.Title">Adres invoeren</sys:String>
+    <sys:String x:Key="Address.EditTitle">Adres bewerken</sys:String>
     <sys:String x:Key="Address.Name">Naam</sys:String>
     <sys:String x:Key="Address.NameBoxName">Naam van de ontvanger</sys:String>
     <sys:String x:Key="Address.Street">Straat en huisnummer</sys:String>
@@ -53,6 +54,7 @@
     <sys:String x:Key="Address.CountryBoxName">Land van de ontvanger, optioneel</sys:String>
     <sys:String x:Key="Address.SaveAndPrint">Afdrukken en opslaan</sys:String>
     <sys:String x:Key="Address.Print">Afdrukken</sys:String>
+    <sys:String x:Key="Address.Save">Opslaan</sys:String>
     <sys:String x:Key="Address.Cancel">Annuleren</sys:String>
     <sys:String x:Key="Address.ValidationMsg">Vul ten minste naam, straat en postcode/plaats in.</sys:String>
     <sys:String x:Key="Address.ValidationTitle">Onvolledige invoer</sys:String>
@@ -67,11 +69,28 @@
     <sys:String x:Key="AddressBook.Title">Adresboek</sys:String>
     <sys:String x:Key="AddressBook.ListName">Opgeslagen ontvangers</sys:String>
     <sys:String x:Key="AddressBook.Print">Afdrukken</sys:String>
+    <sys:String x:Key="AddressBook.Edit">Bewerken</sys:String>
     <sys:String x:Key="AddressBook.Delete">Verwijderen</sys:String>
     <sys:String x:Key="AddressBook.Close">Sluiten</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionMsg">Selecteer eerst een adres uit de lijst.</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionTitle">Geen selectie</sys:String>
     <sys:String x:Key="AddressBook.DeleteConfirm">“{0}” echt uit het adresboek verwijderen?</sys:String>
     <sys:String x:Key="AddressBook.DeleteTitle">Adres verwijderen</sys:String>
+
+    <!-- WelcomeWindow -->
+    <sys:String x:Key="Welcome.Title">Welkom</sys:String>
+    <sys:String x:Key="Welcome.Heading">Welkom bij AddressPrinter</sys:String>
+    <sys:String x:Key="Welcome.Intro">Voordat je je eerste etiket afdrukt, geef je op welke printer en welk etiketformaat je gebruikt. Beide kun je later wijzigen in de instellingen.</sys:String>
+    <sys:String x:Key="Welcome.PrinterLabel">Printer</sys:String>
+    <sys:String x:Key="Welcome.PrinterComboName">Printer selecteren</sys:String>
+    <sys:String x:Key="Welcome.LabelSize">Etiketformaat</sys:String>
+    <sys:String x:Key="Welcome.WidthLabel">Breedte (mm)</sys:String>
+    <sys:String x:Key="Welcome.WidthBoxName">Etiketbreedte in millimeters</sys:String>
+    <sys:String x:Key="Welcome.HeightLabel">Hoogte (mm)</sys:String>
+    <sys:String x:Key="Welcome.HeightBoxName">Etikethoogte in millimeters</sys:String>
+    <sys:String x:Key="Welcome.Finish">Voltooien</sys:String>
+    <sys:String x:Key="Welcome.Skip">Overslaan</sys:String>
+    <sys:String x:Key="Welcome.ValidationMsg">Voer een positief getal in voor de etiketbreedte en -hoogte.</sys:String>
+    <sys:String x:Key="Welcome.ValidationTitle">Ongeldig etiketformaat</sys:String>
 
 </ResourceDictionary>

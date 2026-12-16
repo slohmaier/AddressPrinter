@@ -1,4 +1,5 @@
 using System.Windows;
+using System.Windows.Input;
 
 namespace AddressPrinter;
 
@@ -44,6 +45,51 @@ public partial class AddressBookDialog : Window
         var main = Owner as MainWindow;
         var settings = main?.Settings ?? new LabelSettings();
         PrintService.PrintRecipientLabel(settings.PrinterName, settings, recipient);
+    }
+
+    private void EditButton_Click(object sender, RoutedEventArgs e)
+    {
+        EditSelected();
+    }
+
+    private void AddressListBox_MouseDoubleClick(object sender, MouseButtonEventArgs e)
+    {
+        EditSelected();
+    }
+
+    private void AddressListBox_PreviewKeyDown(object sender, KeyEventArgs e)
+    {
+        if (e.Key == Key.F2)
+        {
+            EditSelected();
+            e.Handled = true;
+        }
+    }
+
+    private void EditSelected()
+    {
+        if (SelectedRecipient is not Recipient recipient)
+        {
+            MessageBox.Show(this,
+                Localization.Get("AddressBook.NoSelectionMsg"),
+                Localization.Get("AddressBook.NoSelectionTitle"),
+                MessageBoxButton.OK,
+                MessageBoxImage.Information);
+            return;
+        }
+
+        var dialog = new AddressDialog(recipient) { Owner = this };
+        if (dialog.ShowDialog() == true && dialog.Result is Recipient updated)
+        {
+            int index = _recipients.IndexOf(recipient);
+            if (index >= 0)
+            {
+                _recipients[index] = updated;
+                SettingsService.SaveAddressBook(_recipients);
+                RefreshList();
+                AddressListBox.SelectedIndex = index;
+            }
+        }
     }
 
     private void DeleteButton_Click(object sender, RoutedEventArgs e)

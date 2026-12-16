@@ -43,6 +43,7 @@
     <sys:String x:Key="Settings.Cancel">キャンセル</sys:String>
 
     <sys:String x:Key="Address.Title">宛先を入力</sys:String>
+    <sys:String x:Key="Address.EditTitle">宛先を編集</sys:String>
     <sys:String x:Key="Address.Name">名前</sys:String>
     <sys:String x:Key="Address.NameBoxName">宛先の名前</sys:String>
     <sys:String x:Key="Address.Street">番地と番号</sys:String>
@@ -53,6 +54,7 @@
     <sys:String x:Key="Address.CountryBoxName">宛先の国（任意）</sys:String>
     <sys:String x:Key="Address.SaveAndPrint">印刷して保存</sys:String>
     <sys:String x:Key="Address.Print">印刷</sys:String>
+    <sys:String x:Key="Address.Save">保存</sys:String>
     <sys:String x:Key="Address.Cancel">キャンセル</sys:String>
     <sys:String x:Key="Address.ValidationMsg">名前、番地、郵便番号/市区町村を少なくとも入力してください。</sys:String>
     <sys:String x:Key="Address.ValidationTitle">入力が不完全です</sys:String>
@@ -67,11 +69,28 @@
     <sys:String x:Key="AddressBook.Title">アドレス帳</sys:String>
     <sys:String x:Key="AddressBook.ListName">保存済みの宛先</sys:String>
     <sys:String x:Key="AddressBook.Print">印刷</sys:String>
+    <sys:String x:Key="AddressBook.Edit">編集</sys:String>
     <sys:String x:Key="AddressBook.Delete">削除</sys:String>
     <sys:String x:Key="AddressBook.Close">閉じる</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionMsg">先にリストから宛先を選択してください。</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionTitle">選択なし</sys:String>
     <sys:String x:Key="AddressBook.DeleteConfirm">「{0}」をアドレス帳から本当に削除しますか？</sys:String>
     <sys:String x:Key="AddressBook.DeleteTitle">宛先を削除</sys:String>
+
+    <!-- WelcomeWindow -->
+    <sys:String x:Key="Welcome.Title">ようこそ</sys:String>
+    <sys:String x:Key="Welcome.Heading">AddressPrinter へようこそ</sys:String>
+    <sys:String x:Key="Welcome.Intro">最初のラベルを印刷する前に、使用するプリンターとラベルサイズを指定してください。どちらも後から設定で変更できます。</sys:String>
+    <sys:String x:Key="Welcome.PrinterLabel">プリンター</sys:String>
+    <sys:String x:Key="Welcome.PrinterComboName">プリンターを選択</sys:String>
+    <sys:String x:Key="Welcome.LabelSize">ラベルサイズ</sys:String>
+    <sys:String x:Key="Welcome.WidthLabel">幅 (mm)</sys:String>
+    <sys:String x:Key="Welcome.WidthBoxName">ラベルの幅（ミリメートル）</sys:String>
+    <sys:String x:Key="Welcome.HeightLabel">高さ (mm)</sys:String>
+    <sys:String x:Key="Welcome.HeightBoxName">ラベルの高さ（ミリメートル）</sys:String>
+    <sys:String x:Key="Welcome.Finish">完了</sys:String>
+    <sys:String x:Key="Welcome.Skip">スキップ</sys:String>
+    <sys:String x:Key="Welcome.ValidationMsg">ラベルの幅と高さには正の数を入力してください。</sys:String>
+    <sys:String x:Key="Welcome.ValidationTitle">ラベルサイズが無効です</sys:String>
 
 </ResourceDictionary>

@@ -47,13 +47,13 @@
                 <GroupBox Header="{DynamicResource Settings.GroupSender}" Margin="0,12,0,0">
                     <StackPanel Margin="8">
                         <TextBlock Text="{DynamicResource Settings.SenderName}"/>
-                        <TextBox x:Name="SenderNameBox" Margin="0,2,0,8"
+                        <TextBox x:Name="SenderNameBox" Margin="0,2,0,8" AcceptsReturn="False" TextWrapping="NoWrap"
                                  AutomationProperties.Name="{DynamicResource Settings.SenderNameBoxName}"/>
                         <TextBlock Text="{DynamicResource Settings.SenderStreet}"/>
-                        <TextBox x:Name="SenderStreetBox" Margin="0,2,0,8"
+                        <TextBox x:Name="SenderStreetBox" Margin="0,2,0,8" AcceptsReturn="False" TextWrapping="NoWrap"
                                  AutomationProperties.Name="{DynamicResource Settings.SenderStreetBoxName}"/>
                         <TextBlock Text="{DynamicResource Settings.SenderZipCity}"/>
-                        <TextBox x:Name="SenderZipCityBox" Margin="0,2,0,0"
+                        <TextBox x:Name="SenderZipCityBox" Margin="0,2,0,0" AcceptsReturn="False" TextWrapping="NoWrap"
                                  AutomationProperties.Name="{DynamicResource Settings.SenderZipCityBoxName}"/>
                     </StackPanel>
                 </GroupBox>
@@ -66,11 +66,11 @@
                         </Grid.ColumnDefinitions>
                         <StackPanel Grid.Column="0" Margin="0,0,8,0">
                             <TextBlock Text="{DynamicResource Settings.LabelWidth}"/>
-                            <TextBox x:Name="WidthBox" AutomationProperties.Name="{DynamicResource Settings.WidthBoxName}"/>
+                            <TextBox x:Name="WidthBox" AcceptsReturn="False" TextWrapping="NoWrap" AutomationProperties.Name="{DynamicResource Settings.WidthBoxName}"/>
                         </StackPanel>
                         <StackPanel Grid.Column="1">
                             <TextBlock Text="{DynamicResource Settings.LabelHeight}"/>
-                            <TextBox x:Name="HeightBox" AutomationProperties.Name="{DynamicResource Settings.HeightBoxName}"/>
+                            <TextBox x:Name="HeightBox" AcceptsReturn="False" TextWrapping="NoWrap" AutomationProperties.Name="{DynamicResource Settings.HeightBoxName}"/>
                         </StackPanel>
                     </Grid>
                 </GroupBox>

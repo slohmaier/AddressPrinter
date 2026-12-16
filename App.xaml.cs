@@ -7,8 +7,26 @@ public partial class App : Application
     protected override void OnStartup(StartupEventArgs e)
     {
         base.OnStartup(e);
+        ShutdownMode = ShutdownMode.OnExplicitShutdown;
+
         var settings = SettingsService.LoadSettings();
         Localization.Apply(settings.Language);
         ThemeManager.Apply(settings.Theme);
+
+        if (!settings.FirstRunCompleted)
+        {
+            var welcome = new WelcomeWindow(settings);
+            welcome.ShowDialog();
+            if (!settings.FirstRunCompleted)
+            {
+                settings.FirstRunCompleted = true;
+                SettingsService.SaveSettings(settings);
+            }
+        }
+
+        var main = new MainWindow();
+        MainWindow = main;
+        main.Show();
+        ShutdownMode = ShutdownMode.OnMainWindowClose;
     }
 }

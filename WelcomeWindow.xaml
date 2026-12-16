@@ -1,0 +1,49 @@
+<Window x:Class="AddressPrinter.WelcomeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{DynamicResource Welcome.Title}" Height="500" Width="500" ResizeMode="NoResize"
+        Style="{StaticResource ThemedWindow}"
+        Icon="pack://application:,,,/app.ico"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="{DynamicResource Welcome.Heading}" FontSize="22" FontWeight="SemiBold" TextWrapping="Wrap"/>
+        <TextBlock Grid.Row="1" Text="{DynamicResource Welcome.Intro}" TextWrapping="Wrap" Margin="0,8,0,20"/>
+
+        <StackPanel Grid.Row="2">
+            <TextBlock Text="{DynamicResource Welcome.PrinterLabel}"/>
+            <ComboBox x:Name="PrinterCombo" IsEditable="True" Margin="0,2,0,16"
+                      AutomationProperties.Name="{DynamicResource Welcome.PrinterComboName}"/>
+
+            <TextBlock Text="{DynamicResource Welcome.LabelSize}" FontWeight="SemiBold" Margin="0,0,0,4"/>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0" Margin="0,0,8,0">
+                    <TextBlock Text="{DynamicResource Welcome.WidthLabel}"/>
+                    <TextBox x:Name="WidthBox" Margin="0,2,0,0" AcceptsReturn="False" TextWrapping="NoWrap"
+                             AutomationProperties.Name="{DynamicResource Welcome.WidthBoxName}"/>
+                </StackPanel>
+                <StackPanel Grid.Column="1">
+                    <TextBlock Text="{DynamicResource Welcome.HeightLabel}"/>
+                    <TextBox x:Name="HeightBox" Margin="0,2,0,0" AcceptsReturn="False" TextWrapping="NoWrap"
+                             AutomationProperties.Name="{DynamicResource Welcome.HeightBoxName}"/>
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button x:Name="SkipButton" Content="{DynamicResource Welcome.Skip}" Width="110" Click="SkipButton_Click"/>
+            <Button x:Name="FinishButton" Content="{DynamicResource Welcome.Finish}" Width="110" Margin="8,0,0,0"
+                    IsDefault="True" Click="FinishButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

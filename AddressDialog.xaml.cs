@@ -7,10 +7,26 @@ public partial class AddressDialog : Window
     public Recipient? Result { get; private set; }
     public bool SaveToBook { get; private set; }
 
-    public AddressDialog()
+    public AddressDialog() : this(null)
+    {
+    }
+
+    public AddressDialog(Recipient? existing)
     {
         InitializeComponent();
         Loaded += OnLoaded;
+
+        if (existing != null)
+        {
+            Title = Localization.Get("Address.EditTitle");
+            NameBox.Text = existing.Name;
+            StreetBox.Text = existing.Street;
+            ZipCityBox.Text = existing.ZipCity;
+            CountryBox.Text = existing.Country;
+            SaveAndPrintButton.Content = Localization.Get("Address.Save");
+            PrintButton.Visibility = Visibility.Collapsed;
+        }
+
         NameBox.Focus();
     }
 
@@ -44,12 +60,17 @@ public partial class AddressDialog : Window
 
         Result = new Recipient
         {
-            Name = NameBox.Text.Trim(),
-            Street = StreetBox.Text.Trim(),
-            ZipCity = ZipCityBox.Text.Trim(),
-            Country = CountryBox.Text.Trim()
+            Name = SingleLine(NameBox.Text),
+            Street = SingleLine(StreetBox.Text),
+            ZipCity = SingleLine(ZipCityBox.Text),
+            Country = SingleLine(CountryBox.Text)
         };
         return true;
+    }
+
+    private static string SingleLine(string text)
+    {
+        return text.Replace("\r", " ").Replace("\n", " ").Trim();
     }
 
     private void PrintButton_Click(object sender, RoutedEventArgs e)

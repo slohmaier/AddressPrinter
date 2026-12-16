@@ -8,7 +8,7 @@ Read the binding rules below before any tool call.
 - **Purpose:** Prints address, sender and `#PORTO` labels on a thermal label printer.
 - **Target hardware:** Phomemo M220 (USB, 203 DPI) — tested exclusively with this model.
   Other printers/models are not guaranteed to be supported.
-- **Status:** Active (version 1.0.0)
+- **Status:** Active (version 1.1.0)
 - **License:** MIT (see `LICENSE`)
 - **Repo:** https://github.com/slohmaier/AddressPrinter (public)
 

@@ -46,6 +46,7 @@
 
     <!-- AddressDialog -->
     <sys:String x:Key="Address.Title">Enter address</sys:String>
+    <sys:String x:Key="Address.EditTitle">Edit address</sys:String>
     <sys:String x:Key="Address.Name">Name</sys:String>
     <sys:String x:Key="Address.NameBoxName">Recipient name</sys:String>
     <sys:String x:Key="Address.Street">Street and house number</sys:String>
@@ -56,6 +57,7 @@
     <sys:String x:Key="Address.CountryBoxName">Recipient country, optional</sys:String>
     <sys:String x:Key="Address.SaveAndPrint">Print &amp; Save</sys:String>
     <sys:String x:Key="Address.Print">Print</sys:String>
+    <sys:String x:Key="Address.Save">Save</sys:String>
     <sys:String x:Key="Address.Cancel">Cancel</sys:String>
     <sys:String x:Key="Address.ValidationMsg">Please fill in at least name, street and postal code/city.</sys:String>
     <sys:String x:Key="Address.ValidationTitle">Incomplete input</sys:String>
@@ -72,11 +74,28 @@
     <sys:String x:Key="AddressBook.Title">Address book</sys:String>
     <sys:String x:Key="AddressBook.ListName">Saved recipients</sys:String>
     <sys:String x:Key="AddressBook.Print">Print</sys:String>
+    <sys:String x:Key="AddressBook.Edit">Edit</sys:String>
     <sys:String x:Key="AddressBook.Delete">Delete</sys:String>
     <sys:String x:Key="AddressBook.Close">Close</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionMsg">Please select an address from the list first.</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionTitle">No selection</sys:String>
     <sys:String x:Key="AddressBook.DeleteConfirm">Really delete “{0}” from the address book?</sys:String>
     <sys:String x:Key="AddressBook.DeleteTitle">Delete address</sys:String>
+
+    <!-- WelcomeWindow -->
+    <sys:String x:Key="Welcome.Title">Welcome</sys:String>
+    <sys:String x:Key="Welcome.Heading">Welcome to AddressPrinter</sys:String>
+    <sys:String x:Key="Welcome.Intro">Before you print your first label, tell AddressPrinter which printer and which label size you use. You can change both later in the settings.</sys:String>
+    <sys:String x:Key="Welcome.PrinterLabel">Printer</sys:String>
+    <sys:String x:Key="Welcome.PrinterComboName">Select printer</sys:String>
+    <sys:String x:Key="Welcome.LabelSize">Label size</sys:String>
+    <sys:String x:Key="Welcome.WidthLabel">Width (mm)</sys:String>
+    <sys:String x:Key="Welcome.WidthBoxName">Label width in millimetres</sys:String>
+    <sys:String x:Key="Welcome.HeightLabel">Height (mm)</sys:String>
+    <sys:String x:Key="Welcome.HeightBoxName">Label height in millimetres</sys:String>
+    <sys:String x:Key="Welcome.Finish">Finish</sys:String>
+    <sys:String x:Key="Welcome.Skip">Skip</sys:String>
+    <sys:String x:Key="Welcome.ValidationMsg">Please enter a positive number for the label width and height.</sys:String>
+    <sys:String x:Key="Welcome.ValidationTitle">Invalid label size</sys:String>
 
 </ResourceDictionary>

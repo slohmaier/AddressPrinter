@@ -50,13 +50,13 @@ public partial class SettingsWindow : Window
     private void SaveButton_Click(object sender, RoutedEventArgs e)
     {
         _settings.PrinterName = PrinterCombo.Text;
-        _settings.SenderName = SenderNameBox.Text.Trim();
-        _settings.SenderStreet = SenderStreetBox.Text.Trim();
-        _settings.SenderZipCity = SenderZipCityBox.Text.Trim();
+        _settings.SenderName = SingleLine(SenderNameBox.Text);
+        _settings.SenderStreet = SingleLine(SenderStreetBox.Text);
+        _settings.SenderZipCity = SingleLine(SenderZipCityBox.Text);
 
-        if (double.TryParse(WidthBox.Text, out var w) && w > 0)
+        if (double.TryParse(SingleLine(WidthBox.Text), out var w) && w > 0)
             _settings.LabelWidthMm = w;
-        if (double.TryParse(HeightBox.Text, out var h) && h > 0)
+        if (double.TryParse(SingleLine(HeightBox.Text), out var h) && h > 0)
             _settings.LabelHeightMm = h;
 
         _settings.Theme = (ThemeCombo.SelectedItem as ComboBoxItem)?.Tag as string ?? "system";
@@ -71,5 +71,10 @@ public partial class SettingsWindow : Window
     private void CancelButton_Click(object sender, RoutedEventArgs e)
     {
         DialogResult = false;
+    }
+
+    private static string SingleLine(string text)
+    {
+        return text.Replace("\r", " ").Replace("\n", " ").Trim();
     }
 }

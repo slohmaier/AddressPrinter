@@ -46,6 +46,7 @@
 
     <!-- AddressDialog -->
     <sys:String x:Key="Address.Title">Adresse eingeben</sys:String>
+    <sys:String x:Key="Address.EditTitle">Adresse bearbeiten</sys:String>
     <sys:String x:Key="Address.Name">Name</sys:String>
     <sys:String x:Key="Address.NameBoxName">Name des Empfängers</sys:String>
     <sys:String x:Key="Address.Street">Straße und Hausnummer</sys:String>
@@ -56,6 +57,7 @@
     <sys:String x:Key="Address.CountryBoxName">Land des Empfängers, optional</sys:String>
     <sys:String x:Key="Address.SaveAndPrint">Drucken &amp; Speichern</sys:String>
     <sys:String x:Key="Address.Print">Drucken</sys:String>
+    <sys:String x:Key="Address.Save">Speichern</sys:String>
     <sys:String x:Key="Address.Cancel">Abbrechen</sys:String>
     <sys:String x:Key="Address.ValidationMsg">Bitte fülle mindestens Name, Straße und PLZ/Ort aus.</sys:String>
     <sys:String x:Key="Address.ValidationTitle">Eingabe unvollständig</sys:String>
@@ -72,11 +74,28 @@
     <sys:String x:Key="AddressBook.Title">Adressbuch</sys:String>
     <sys:String x:Key="AddressBook.ListName">Gespeicherte Empfänger</sys:String>
     <sys:String x:Key="AddressBook.Print">Drucken</sys:String>
+    <sys:String x:Key="AddressBook.Edit">Bearbeiten</sys:String>
     <sys:String x:Key="AddressBook.Delete">Löschen</sys:String>
     <sys:String x:Key="AddressBook.Close">Schließen</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionMsg">Bitte wähle zuerst eine Adresse aus der Liste.</sys:String>
     <sys:String x:Key="AddressBook.NoSelectionTitle">Keine Auswahl</sys:String>
     <sys:String x:Key="AddressBook.DeleteConfirm">„{0}“ wirklich aus dem Adressbuch löschen?</sys:String>
     <sys:String x:Key="AddressBook.DeleteTitle">Adresse löschen</sys:String>
+
+    <!-- WelcomeWindow -->
+    <sys:String x:Key="Welcome.Title">Willkommen</sys:String>
+    <sys:String x:Key="Welcome.Heading">Willkommen bei AddressPrinter</sys:String>
+    <sys:String x:Key="Welcome.Intro">Bevor du das erste Label druckst, gib an, welchen Drucker und welche Labelgröße du verwendest. Beides kannst du später in den Einstellungen ändern.</sys:String>
+    <sys:String x:Key="Welcome.PrinterLabel">Drucker</sys:String>
+    <sys:String x:Key="Welcome.PrinterComboName">Drucker auswählen</sys:String>
+    <sys:String x:Key="Welcome.LabelSize">Labelgröße</sys:String>
+    <sys:String x:Key="Welcome.WidthLabel">Breite (mm)</sys:String>
+    <sys:String x:Key="Welcome.WidthBoxName">Labelbreite in Millimetern</sys:String>
+    <sys:String x:Key="Welcome.HeightLabel">Höhe (mm)</sys:String>
+    <sys:String x:Key="Welcome.HeightBoxName">Labelhöhe in Millimetern</sys:String>
+    <sys:String x:Key="Welcome.Finish">Fertig</sys:String>
+    <sys:String x:Key="Welcome.Skip">Überspringen</sys:String>
+    <sys:String x:Key="Welcome.ValidationMsg">Bitte gib für Labelbreite und -höhe eine positive Zahl ein.</sys:String>
+    <sys:String x:Key="Welcome.ValidationTitle">Ungültige Labelgröße</sys:String>
 
 </ResourceDictionary>

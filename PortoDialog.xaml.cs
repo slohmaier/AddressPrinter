@@ -29,7 +29,7 @@ public partial class PortoDialog : Window
 
     private void PrintButton_Click(object sender, RoutedEventArgs e)
     {
-        Code = CodeBox.Text.Trim();
+        Code = CodeBox.Text.Replace("\r", "").Replace("\n", "").Trim();
         DialogResult = true;
     }
 }

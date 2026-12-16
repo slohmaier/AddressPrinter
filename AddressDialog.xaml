@@ -24,16 +24,16 @@
             </Grid.ColumnDefinitions>
 
             <TextBlock Grid.Row="0" Grid.Column="0" Text="{DynamicResource Address.Name}" VerticalAlignment="Center"/>
-            <TextBox Grid.Row="0" Grid.Column="1" x:Name="NameBox" Margin="4,2"
+            <TextBox Grid.Row="0" Grid.Column="1" x:Name="NameBox" Margin="4,2" AcceptsReturn="False" TextWrapping="NoWrap"
                      AutomationProperties.Name="{DynamicResource Address.NameBoxName}"/>
             <TextBlock Grid.Row="1" Grid.Column="0" Text="{DynamicResource Address.Street}" VerticalAlignment="Center"/>
-            <TextBox Grid.Row="1" Grid.Column="1" x:Name="StreetBox" Margin="4,2"
+            <TextBox Grid.Row="1" Grid.Column="1" x:Name="StreetBox" Margin="4,2" AcceptsReturn="False" TextWrapping="NoWrap"
                      AutomationProperties.Name="{DynamicResource Address.StreetBoxName}"/>
             <TextBlock Grid.Row="2" Grid.Column="0" Text="{DynamicResource Address.ZipCity}" VerticalAlignment="Center"/>
-            <TextBox Grid.Row="2" Grid.Column="1" x:Name="ZipCityBox" Margin="4,2"
+            <TextBox Grid.Row="2" Grid.Column="1" x:Name="ZipCityBox" Margin="4,2" AcceptsReturn="False" TextWrapping="NoWrap"
                      AutomationProperties.Name="{DynamicResource Address.ZipCityBoxName}"/>
             <TextBlock Grid.Row="3" Grid.Column="0" Text="{DynamicResource Address.Country}" VerticalAlignment="Center"/>
-            <TextBox Grid.Row="3" Grid.Column="1" x:Name="CountryBox" Margin="4,2"
+            <TextBox Grid.Row="3" Grid.Column="1" x:Name="CountryBox" Margin="4,2" AcceptsReturn="False" TextWrapping="NoWrap"
                      AutomationProperties.Name="{DynamicResource Address.CountryBoxName}"/>
         </Grid>
 

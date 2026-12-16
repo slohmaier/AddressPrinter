@@ -28,8 +28,9 @@ SmartScreen may still warn on machines that do not trust it – choose
 - **Print #PORTO** – prints the large `#PORTO` headline with a DHL code underneath. For more about the Deutsche Post mobile stamp, see [Mobile Briefmarke](https://www.deutschepost.de/de/m/mobile-briefmarke.html).
 - **Print sender** – prints the sender address configured in settings.
 - **Print address** – input dialog for name, street, post code/city, and optional country; prints the recipient label. Optionally save to the address book via "Print & Save".
-- **Address book** – store, select, print or delete recurring recipients.
+- **Address book** – store, select, edit, print or delete recurring recipients; edit via the Edit button, double-click or F2.
 - **Label size** – width and height of the loaded label (in mm) configured in settings; the layout adapts automatically.
+- **First-run welcome** – on first start a welcome screen asks for the printer and label width/height; it can be skipped and changed later in the settings.
 - **Theme** – light, dark, or follow system.
 - **Localisation** – 8 languages: English, German, Spanish, French, Italian, Japanese, Dutch, Portuguese.
 
@@ -40,7 +41,7 @@ SmartScreen may still warn on machines that do not trust it – choose
 | Print #PORTO | Prompts for the DHL code, then prints the `#PORTO` label |
 | Print sender | Prints the sender address configured in the settings |
 | Print address | Prompts for a recipient, then prints the address label |
-| Print from address book | Opens the address book to print or delete a saved recipient |
+| Print from address book | Opens the address book to edit, print or delete a saved recipient |
 | Settings… | Printer, theme, language, sender and label size |
 
 ![The Print #PORTO dialog with a DHL code entered](docs/screenshot-porto.png)
@@ -50,6 +51,8 @@ SmartScreen may still warn on machines that do not trust it – choose
 ![The Address book dialog listing saved recipients with Print, Delete and Close](docs/screenshot-addressbook.png)
 
 ![The Settings dialog with printer, appearance, sender and label size](docs/screenshot-settings.png)
+
+![Printed labels on a white envelope: sender address top left, #PORTO 123456 top right and recipient address bottom right](docs/demo-labels.jpg)
 
 ### Accessibility
 

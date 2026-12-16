@@ -13,7 +13,9 @@
 
         <ListBox x:Name="AddressListBox" Grid.Row="0"
                  AutomationProperties.Name="{DynamicResource AddressBook.ListName}"
-                 SelectionMode="Single">
+                 SelectionMode="Single"
+                 MouseDoubleClick="AddressListBox_MouseDoubleClick"
+                 PreviewKeyDown="AddressListBox_PreviewKeyDown">
             <ListBox.ItemTemplate>
                 <DataTemplate>
                     <TextBlock>
@@ -31,6 +33,7 @@
 
         <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
             <Button x:Name="PrintButton" Content="{DynamicResource AddressBook.Print}" Width="100" Click="PrintButton_Click"/>
+            <Button x:Name="EditButton" Content="{DynamicResource AddressBook.Edit}" Width="90" Margin="8,0,0,0" Click="EditButton_Click"/>
             <Button x:Name="DeleteButton" Content="{DynamicResource AddressBook.Delete}" Width="90" Margin="8,0,0,0" Click="DeleteButton_Click"/>
             <Button x:Name="CloseButton" Content="{DynamicResource AddressBook.Close}" Width="90" Margin="8,0,0,0" IsCancel="True" Click="CloseButton_Click"/>
         </StackPanel>

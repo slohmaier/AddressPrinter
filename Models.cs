@@ -10,6 +10,7 @@ public sealed class LabelSettings
     public double LabelHeightMm { get; set; } = 36.0;
     public string Theme { get; set; } = "system";
     public string Language { get; set; } = "en";
+    public bool FirstRunCompleted { get; set; }
 }
 
 public sealed class Recipient
