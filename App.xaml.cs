@@ -9,6 +9,11 @@ public partial class App : Application
         base.OnStartup(e);
         ShutdownMode = ShutdownMode.OnExplicitShutdown;
 
+        if (e.Args.Any(a => a.Equals("--reset-settings", StringComparison.OrdinalIgnoreCase)))
+            SettingsService.DeleteSettings();
+        else if (e.Args.Any(a => a.Equals("--reset-welcome", StringComparison.OrdinalIgnoreCase)))
+            SettingsService.ResetWelcome();
+
         var settings = SettingsService.LoadSettings();
         Localization.Apply(settings.Language);
         ThemeManager.Apply(settings.Theme);

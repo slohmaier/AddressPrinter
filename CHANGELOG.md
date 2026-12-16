@@ -10,6 +10,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - First-run welcome screen asking for printer and label width/height, shown once until
   completed or skipped; existing installations see it once as well.
 - Demo photo of printed labels on an envelope in the README.
+- Command-line flags `--reset-welcome` (re-open the welcome screen) and `--reset-settings`
+  (delete `settings.json`) for testing.
 
 ### Changed
 - All text entry fields (#PORTO code, addresses, sender, label size and printer) are explicit

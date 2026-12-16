@@ -33,6 +33,19 @@ public static class SettingsService
         File.WriteAllText(ConfigPath, JsonSerializer.Serialize(settings, JsonOptions));
     }
 
+    public static void ResetWelcome()
+    {
+        var settings = LoadSettings();
+        settings.FirstRunCompleted = false;
+        SaveSettings(settings);
+    }
+
+    public static void DeleteSettings()
+    {
+        if (File.Exists(ConfigPath))
+            File.Delete(ConfigPath);
+    }
+
     public static List<Recipient> LoadAddressBook()
     {
         try

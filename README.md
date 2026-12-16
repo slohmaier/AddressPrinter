@@ -83,6 +83,11 @@ Settings are stored as JSON in `%APPDATA%\AddressPrinter\`:
 - `settings.json` – printer, sender, label size, theme, language
 - `addressbook.json` – saved recipients
 
+Command-line flags for testing:
+
+- `--reset-welcome` – re-opens the first-run welcome screen on the next start; other settings are kept.
+- `--reset-settings` – deletes `settings.json` so the app starts like a fresh install (`addressbook.json` is kept).
+
 ## Important Note
 
 This software has been tested exclusively with a **Phomemo M220** (via USB). Functionality with other Phomemo models or other thermal label printers is not guaranteed.
